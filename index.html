@@ -66,7 +66,7 @@ h1,h2,h3,p{margin-top:0}h1,h2,.serif{font-family:var(--serif);font-weight:400}h1
 .gift-lid:before{content:"";position:absolute;left:42%;width:24%;height:100%;background:linear-gradient(90deg,#c18a46,#f0d18a,#a66c35)}
 .bow{position:absolute;z-index:3;top:0;left:50%;transform:translateX(-50%);width:70px;height:36px}.bow:before,.bow:after{content:"";position:absolute;width:36px;height:25px;border:7px solid #e6c27b;border-radius:50% 50% 10% 50%;transform:rotate(28deg)}.bow:after{left:34px;transform:scaleX(-1) rotate(28deg)}
 .gift.open .gift-lid{transform:translate(14px,-65px) rotate(12deg)}.gift.open .bow{transform:translate(-50%,-65px) rotate(12deg);transition:.8s}
-.gift-glow{position:absolute;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(244,203,119,.36),transparent 68%);opacity:0;transition:.8s}.gift.open+.gift-glow{opacity:1}
+.gift-glow{position:absolute;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(244,203,119,.36),transparent 68%);opacity:0;pointer-events:none;transition:.8s}.gift.open+.gift-glow{opacity:1}
 .gift-message{max-width:570px;margin:0 auto;padding:28px;border:1px solid var(--line);background:rgba(255,255,255,.05);text-align:center;display:none;animation:paperIn .8s ease}.gift-message.show{display:block}
 .wishes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
 .wish{min-height:155px;padding:22px 16px;border:1px solid rgba(231,199,131,.18);background:rgba(255,255,255,.035);color:var(--cream);text-align:center;transition:.3s;position:relative;overflow:hidden}
